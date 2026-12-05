@@ -46,7 +46,30 @@ Food photos and text you send for AI analysis are processed to give you a result
 
 ## Delete some data without deleting your account
 
-You can remove individual entries at any time in the app: delete foods you have logged and remove logged activities. To have other specific data removed while keeping your account, email [sanduld724@gmail.com](mailto:sanduld724@gmail.com).
+You can keep your account and ask us to delete only some of your data.
+
+### By email (any data)
+
+1. Email **[sanduld724@gmail.com](mailto:sanduld724@gmail.com?subject=Delete%20my%20Food%20Tracker%20100%20data)**.
+2. Use the subject **"Delete my Food Tracker 100 data"**.
+3. Send it from the email address you use to sign in.
+4. Say which data you want deleted, for example:
+   - your whole food diary, or the entries for certain dates
+   - your weight history
+   - your step, activity or water history
+   - your profile picture
+
+We delete the data you ask for and reply to confirm within **30 days**. Deleted data cannot be restored.
+
+### In the app
+
+- **Activities:** on the **Dashboard**, tap the bin icon next to an activity to delete it.
+- **Foods you just added:** on the add-food screen, remove an item from the meal list before you leave the screen, and it is deleted.
+- **Profile details** (weight, height, age, goals): edit or replace them at any time in **Profile → Edit Profile**.
+
+### What is kept
+
+Your account, and any data you did not ask us to delete, stay as they are. Purchase and reward transaction records are kept as described in [What is kept, and for how long](#what-is-kept-and-for-how-long).
 
 ---
 
