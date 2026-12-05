@@ -104,7 +104,7 @@ Google's advertising policy: https://policies.google.com/technologies/ads
 ## 7. Data Retention and Deletion
 - Your data is kept while your account is active.
 - **Delete your account** at any time in the app: **Profile → Delete Account**. This immediately deletes your account, profile, food diary, activity, water and step history, profile picture, AI credit balance and notification token.
-- You can also delete individual food entries and activities in the app without deleting your account.
+- To delete only some of your data (for example your food diary or weight history) while keeping your account, email us; see [Delete your account](delete-account.md#delete-some-data-without-deleting-your-account). Activities can also be deleted in the app from the Dashboard.
 - Internal purchase and reward transaction records (a transaction reference, your former account ID and the number of scans, with no health or diary data) are kept for up to 24 months to prevent fraud and for accounting.
 - Google Play and RevenueCat keep their own purchase records as required by law.
 
