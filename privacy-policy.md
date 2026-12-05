@@ -30,7 +30,7 @@ This Privacy Policy explains what information Food Tracker 100 ("we", "our", "th
 | **Purchase history** | Subscriptions and scan-pack purchases made through Google Play, and AI credits earned by watching ads. |
 | **Device identifiers** | The advertising ID (used by Google AdMob) and a push-notification token (if you allow notifications). |
 | **Approximate location** | Derived from your IP address by Google AdMob for advertising. We do not request or use your precise location. |
-| **Diagnostics** | Technical data such as device model, OS version and ad performance, collected by the Google AdMob SDK. |
+| **Diagnostics and app performance** | Crash logs and performance data, and technical data such as device model, OS version and ad performance, collected by the Google AdMob SDK. |
 
 We do **not** use any separate analytics or tracking SDK.
 
@@ -71,7 +71,7 @@ We use the following services to run the app. Service providers process data onl
 | **USDA FoodData Central** | Food search terms | Nutrition database lookup (no personal data is sent) |
 | **Google Play Billing** | Purchase details | Processing subscriptions and purchases |
 | **RevenueCat** | Your app account ID, purchase and subscription status | Managing subscriptions and checking entitlements |
-| **Google AdMob** | Advertising ID, approximate location (IP address), device and diagnostic data | Showing ads, measuring ads and preventing ad fraud |
+| **Google AdMob** | Advertising ID, approximate location (IP address), ad interactions, crash logs, performance and diagnostic data | Showing ads, measuring ads, analytics and preventing ad fraud |
 | **Expo push notification service** | Push-notification token | Delivering notifications you have turned on |
 | **EmailJS** | Your feedback message and account email | Delivering feedback you send to us |
 
